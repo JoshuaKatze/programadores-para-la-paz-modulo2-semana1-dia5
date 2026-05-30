@@ -1,47 +1,47 @@
 Conceptos básicos de promesas – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 30/05/2026
+Nombre de la rama: joshua_fernandez
 
 Responde con tus propias palabras.
 
 1. ¿Qué es una promesa en JavaScript?
 
-Respuesta:
+Respuesta: Como el mismo nombre lo dice es como un "pacto" en el codigo, JavaScript dice que los datos aun no estan pero "promete" darlos, asi el codigo puede seguir corriendo mientras
 
 2. ¿Por qué fetch devuelve una promesa?
 
-Respuesta:
+Respuesta: Porque la peticion no es respondida de inmediato, por lo que fetch envia una promesa para no tener que congelar todo en espera de una respuesta del servidor
 
 3. ¿Qué significa esperar una respuesta del servidor?
 
-Respuesta:
+Respuesta: Significa que el cliente (app.js) envio previamente una peticion al servidor (server.js) y se queda en "modo espera" en lo que el servidor comprueba que todo este bien, mandando un estado (200 si esta bien o 400 si esta mal por ejemplo) y su respectiva respuesta
 
 4. ¿Qué hace .then()?
 
-Respuesta:
+Respuesta: Es el camino que se activa cuando la promesa se ha cumplido exitosamente, dentro de esta se ingresa la funcion que procesa los datos que llegaron del servidor
 
 5. ¿Qué hace .catch()?
 
-Respuesta:
+Respuesta: Es la red de seguridad para los errores. Si algo sale mal en cualquier parte del proceso, el código salta directo al .catch() para que la aplicación no se rompa y puedas mostrar un mensaje de alerta.
 
 6. ¿Qué diferencia hay entre una respuesta exitosa y un error?
 
-Respuesta:
+Respuesta: La respuesta exitosa significa que la comunicación fluyo, el servidor entendió la petición y devolvió lo que se esperaba. Un error significa que algo falló en el camino: o pusiste mal la ruta, o faltaron datos obligatorios, o la conexión se cayo.
 
 7. ¿Qué hace respuesta.json() en esta práctica?
 
-Respuesta:
+Respuesta: Lo que hace es convertir el texto en .json a un array de JavaScript
 
 8. ¿Qué pasa si el servidor no está funcionando?
 
-Respuesta:
+Respuesta: el flujo se salta los .then() y cae directo en el .catch(), mostrando en la pantalla el mensaje de error
 
 9. ¿Por qué una plataforma comunitaria debe mostrar errores comprensibles?
 
-Respuesta:
+Respuesta: Porque los usuarios de la comunidad no tienen por qué saber programación. Si a alguien le falta el título y le sale un error que no entienda, se frustrara y cerrará la página. Si le dices claramente "Falta el título...", el usuario entiende al toque qué hizo mal y lo corregira.
 
 10. ¿Cómo se relacionan promesas, fetch y API?
 
-Respuesta:
+Respuesta: Estas trabajan en equipo para la app API es el puente con las rutas listas; fetch te ayuda a pasar por ese puente, enviar o pedir informacion; y las promesas son quienes vigilan que todo salga bien, tanto como si sale bien (.then) o mal (.catch)

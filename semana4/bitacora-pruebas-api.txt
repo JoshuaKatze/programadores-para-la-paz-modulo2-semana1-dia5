@@ -1,8 +1,8 @@
 Bitácora de pruebas de API – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 30/05/2026
+Nombre de la rama: joshua_fernandez
 
 Prueba 1: Consultar propuestas
 
@@ -15,21 +15,21 @@ La API muestra la lista de propuestas.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: SI
 
 Prueba 2: Enviar propuesta completa
 
 Ruta:
 POST /api/propuestas
 
-Datos enviados:
-Título:
-Mensaje:
-Categoría:
-Audiencia:
-Tono:
-Llamado a la acción:
-Autor:
+Datos enviados: ID 2
+Título: "Hola revisen bien esto"
+Mensaje: "Revisen constantemente las propuestas recibidas"
+Categoría: "prevencion-desinformacion"
+Audiencia: "Equipo de desarrollo"
+Tono: "preventivo"
+Llamado a la acción: "Revisar la informacion antes de proceder con cualquier cosa"
+Autor: "Comunidad antidesinformacion"
 
 Resultado esperado:
 La API guarda la propuesta y responde con mensaje de confirmación.
@@ -37,7 +37,7 @@ La API guarda la propuesta y responde con mensaje de confirmación.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: SI
 
 Prueba 3: Enviar sin título
 
@@ -47,7 +47,7 @@ La API responde que falta el título.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: SI
 
 Prueba 4: Enviar sin mensaje
 
@@ -57,9 +57,9 @@ La API responde que falta el mensaje.
 Resultado observado:
 
 ¿Funcionó?
-Respuesta:
+Respuesta: SI
 
 Conclusión:
 ¿Qué prueba te ayudó más a entender el funcionamiento de la API?
 
-Respuesta:
+Respuesta: En la que envie mi propia propuesta pues pude ver como fluia el codigo resultando en que podia consultar mi propia propuesta alli mismo.

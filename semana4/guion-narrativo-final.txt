@@ -1,61 +1,61 @@
 Guion narrativo final – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 30/05/2026
+Nombre de la rama: joshua_fernandez
 
 Título de la herramienta o sección comunitaria:
 
-Respuesta:
+Respuesta: Banco de Propuestas Ciudadanas / API Comunitaria
 
 1. Narrativa digital
 
 ¿Qué necesidad comunitaria atiende esta herramienta?
 
-Respuesta:
+Respuesta: Permite que los vecinos compartan ideas de forma organizada para mejorar la convivencia, frenar los chismes o noticias falsas, y proponer talleres, asegurando que todo se revise antes de publicarse para evitar desinformacion
 
 2. Audiencia
 
 ¿A quién va dirigida?
 
-Respuesta:
+Respuesta: A todos los habitantes de la comunidad local, líderes vecinales, jóvenes y colectivos sociales que quieran participar activamente
 
 3. Tono
 
 ¿Qué tono debe usar la comunicación?
 
-Respuesta:
+Respuesta: Claro e informativo, sin mensajes alarmistas, que incentiven al odio
 
 4. Llamado a la acción
 
 ¿Qué debe hacer la comunidad después de leer o usar esta herramienta?
 
-Respuesta:
+Respuesta: Usar el formulario para proponer ideas nuevas y consultar los canales oficiales del barrio para verificar cualquier información antes de compartirla.
 
 5. Lenguaje responsable y no estigmatizante
 
 ¿Cómo se evitarán mensajes ofensivos, alarmistas, excluyentes o que refuercen prejuicios?
 
-Respuesta:
+Respuesta: A través de un filtro editorial obligatorio. El servidor revisa que los textos cumplan con las normas de convivencia, me imagino puede ser con ayuda de AI
 
 6. Reglas editoriales mínimas
 
 Escribe tres reglas que debe cumplir un mensaje antes de publicarse.
 
-Regla 1:
+Regla 1: Todo mensaje deber venir acompañado de su autor
 
-Regla 2:
+Regla 2: Nada de mensajes en los que se incite al odio
 
-Regla 3:
+Regla 3: Mensajes claros y bien redactados para evitar malas supociosiones
 
 7. Mensaje principal
 
 Escribe un mensaje breve para presentar la herramienta a la comunidad.
 
-Respuesta:
+Respuesta: ¡Construir un barrio mejor está a un clic! Te damos la bienvenida a nuestro espacio comunitario: un lugar seguro para proponer ideas, informarte sin chismes y trabajar juntos por la paz de nuestra comunidad. ¡Deja tu propuesta hoy mismo!
 
 8. Respuesta de confirmación
 
 Escribe una respuesta clara para una persona que envía una propuesta.
 
-Respuesta:
+Respuesta: Gracias (nombre). Tu propuesta fue recibida, guardada y queda pendiente de revisión editorial responsable.

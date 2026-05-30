@@ -1,8 +1,8 @@
 Reflexión de cierre – Módulo 2 Semana 1 Día 5
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Joshua Daniel Fernandez Castro
+Fecha: 30/05/2026
+Nombre de la rama: joshua_fernandez
 
 Escribe una reflexión de 8 a 10 líneas respondiendo:
 
@@ -29,4 +29,9 @@ En tu respuesta menciona al menos cuatro de estas ideas:
 - participación ciudadana
 - cultura de paz
 
-Respuesta:
+Respuesta: Esta semana aprendí que programar no es solo tirar código, sino crear herramientas reales para la participación ciudadana. Al conectar el
+formulario de nuestra app con el servidor a través de fetch, entendí cómo funcionan las promesas en la vida real: esa espera mientras el servidor procesa
+los datos y decide el camino usando .then() si todo marcha bien o .catch() si el sistema falla. Además, el backend no puede recibir cualquier cosa; por eso
+aplicamos validaciones estrictas antes de guardar el JSON, asegurando que el contenido use un lenguaje responsable y no estigmatizante antes de publicarse.
+Al final, los condicionales del código y las reglas de una narrativa digital limpia sirven exactamente para lo mismo: cuidar la convivencia, frenar los chismes
+en el barrio y construir una verdadera cultura de paz desde la tecnología.
